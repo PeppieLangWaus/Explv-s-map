@@ -1,6 +1,6 @@
 {
   "name": "explv.github.io",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explv's Map",
   "type": "module",
   "main": "index.js",
